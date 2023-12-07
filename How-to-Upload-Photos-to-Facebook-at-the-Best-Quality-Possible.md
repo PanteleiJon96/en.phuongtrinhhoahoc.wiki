@@ -1,0 +1,4 @@
+Facebook is a great tool for sharing your images online with friends and family. Many of us do this on a regular basis, but photographers will often find their images heavily compressed. You’ve probably uploaded a photo that looked fine on your computer, but once on Facebook it looked soft and not as good!
+
+This guide will give you all the top tips for uploading images to Facebook and retaining as much quality as possible. I will cover optimum sizes, file types and other tips for getting the most out of your image.
+[https://en.phuongtrinhhoahoc.com/how-to-post-photos-to-facebook-without-breaking-on-iphone-13/](https://en.phuongtrinhhoahoc.com/how-to-post-photos-to-facebook-without-breaking-on-iphone-13/)
