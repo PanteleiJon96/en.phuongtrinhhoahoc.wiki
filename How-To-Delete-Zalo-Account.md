@@ -1,0 +1,2 @@
+Zalo is a popular messaging app used by millions of people worldwide. However, for various reasons, you might find yourself wanting to delete your Zalo account. This article will guide you through the process of deleting your Zalo account while providing important information and alternatives.
+[https://en.phuongtrinhhoahoc.com/how-to-delete-zalo-account/](https://en.phuongtrinhhoahoc.com/how-to-delete-zalo-account/)
