@@ -1,0 +1,4 @@
+Bottom line: Learn a few shortcuts and tips to save and close all open Excel workbooks.
+Skill level: Beginner
+If you use Excel all day every day like I do, then it can be easy to have a lot of workbooks open at the same time. I try to stay disciplined with this, but sometimes it’s hard. And at the end of the day, we just want to close all open workbooks and go home! So this post contains a few tips for quickly closing all open files to help beat rush hour traffic. 🙂
+[https://en.phuongtrinhhoahoc.com/how-to-turn-off-multiple-excel-files-at-the-same-time/](https://en.phuongtrinhhoahoc.com/how-to-turn-off-multiple-excel-files-at-the-same-time/)
